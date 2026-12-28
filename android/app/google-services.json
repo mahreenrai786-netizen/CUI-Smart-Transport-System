@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929167641929",
+    "project_id": "cui-smart-transport-8f7b8",
+    "storage_bucket": "cui-smart-transport-8f7b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929167641929:android:92d36ce38bdc6809225e98",
+        "android_client_info": {
+          "package_name": "com.example.cui_smart_transport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvyojH2ntIXuESwAk_CfcD2euWsxxQeYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
